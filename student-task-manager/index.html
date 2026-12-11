@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Task Manager</h1>
+        <p>Organize your academic life and manage your tasks.</p>
+    </header>
+
+    <!-- Dashboard -->
+    <main class="container">
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+        </section>
+
+        <!-- Add Task Form -->
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <label for="taskTitle">Task Title</label>
+                <input type="text" id="taskTitle"
+                    placeholder="Enter task title" required>
+
+                <label for="taskDescription">Description</label>
+                <textarea id="taskDescription"
+                    placeholder="Enter task description"></textarea>
+
+                <label for="taskCourse">Course / Subject</label>
+                <input type="text" id="taskCourse"
+                    placeholder="Enter course or subject" required>
+
+                <label for="taskDate">Due Date</label>
+                <input type="date" id="taskDueDate" required>
+
+                <label for="taskPriority">Priority</label>
+                <select id="taskPriority" required>
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <label for="taskCategory">Category</label>
+                <select id="taskCategory" required>
+                    <option value="Assignment">Assignment</option>
+                    <option value="Project">Project</option>
+                    <option value="Examination">Examination</option>
+                    <option value="Personal">Personal Activity</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+
+            </form>
+        </section>
+
+        <!-- Task List -->
+        <section class="task-list">
+
+            <h2>My Tasks</h2>
+
+            <input type="search" id="searchTask"
+                placeholder="Search tasks...">
+
+            <select id="filterStatus">
+                <option value="All">All Tasks</option>
+                <option value="Pending">Pending</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <select id="filterPriority">
+                <option value="All">All Priorities</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <div id="taskContainer">
+                <!-- Tasks will appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Task Manager. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
